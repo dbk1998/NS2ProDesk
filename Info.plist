@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>NS2ProDesk</string>
+<key>CFBundleIdentifier</key><string>local.prodesk.ns2</string>
+<key>CFBundleName</key><string>NS2ProDesk</string>
+<key>CFBundleDisplayName</key><string>NS2ProDesk</string>
+<key>CFBundleIconFile</key><string>NS2ProDesk.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSHumanReadableCopyright</key><string>Copyright © 2026 YH,the Dreamaker</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>1.2</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>通过蓝牙直连你的 Switch 2 Pro 手柄，读取摇杆和按键。</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>读取手柄输入。</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
